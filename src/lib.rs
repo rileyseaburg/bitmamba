@@ -82,7 +82,8 @@ pub fn load_from_repo(repo_id: &str) -> Result<(BitMambaStudent, Tokenizer)> {
 /// ```
 pub fn load_model_from_file(path: &str) -> Result<BitMambaStudent> {
     let device = Device::Cpu;
-    let vb = unsafe { VarBuilder::from_mmaped_safetensors(&[path.into()], DType::F32, &device)? };
+    let path_buf = std::path::PathBuf::from(path);
+    let vb = unsafe { VarBuilder::from_mmaped_safetensors(&[path_buf], DType::F32, &device)? };
     BitMambaStudent::load(vb, device)
 }
 

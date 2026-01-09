@@ -36,6 +36,7 @@ use bitmamba::BitMambaStudent;
 // =========================================================================
 
 #[derive(Debug, Deserialize)]
+#[allow(dead_code)]
 struct ChatCompletionRequest {
     model: String,
     messages: Vec<ChatMessage>,
@@ -50,6 +51,7 @@ struct ChatCompletionRequest {
 }
 
 #[derive(Debug, Deserialize)]
+#[allow(dead_code)]
 struct CompletionRequest {
     model: String,
     prompt: String,
