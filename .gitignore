@@ -1,0 +1,27 @@
+# Build artifacts
+/target/
+Cargo.lock
+
+# Model files (downloaded at runtime)
+*.safetensors
+*.pt
+*.bin
+*.onnx
+
+# Cache directories
+distill_cache/
+.cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
